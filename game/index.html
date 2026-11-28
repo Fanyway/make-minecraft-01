@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <title>Sunspend</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23ffce6d'/%3E%3Cpath d='M8 2 14 8 8 14 2 8Z' fill='%23a85510'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main id="stage">
+      <canvas id="view"></canvas>
+      <div id="veil"></div>
+
+      <div id="hud" class="hidden">
+        <section id="clock-panel">
+          <div id="clock">08:00</div>
+          <div id="phase">MORNING</div>
+          <div id="dayline"><span id="dayline-fill"></span></div>
+          <div id="dayline-label">sunset in 10h 00m</div>
+          <div id="cost">every block costs <b>7 min</b></div>
+          <div id="time-pop">+7 min</div>
+        </section>
+
+        <section id="score-panel">
+          <div class="stat"><span>blocks mined</span><b id="mined">0</b></div>
+          <div class="stat"><span>sunstone</span><b id="sunstone">0</b></div>
+          <div class="goal">
+            <div class="goal-head"><span>kindle the beacon</span><b id="goal-count">0 / 9</b></div>
+            <div class="goal-bar"><span id="goal-fill"></span></div>
+          </div>
+        </section>
+
+        <div id="crosshair"><i></i><i></i></div>
+        <div id="mine-meter"><span id="mine-fill"></span></div>
+        <div id="target-name"></div>
+
+        <div id="hotbar" aria-label="hotbar"></div>
+        <div id="hint">WASD move · LMB mine · RMB place · 1–7 blocks · Esc pause</div>
+        <div id="toast"></div>
+
+        <div id="touch" class="hidden">
+          <div id="stick"><span id="stick-knob"></span></div>
+          <div id="touch-buttons">
+            <button id="btn-mine" type="button">mine</button>
+            <button id="btn-place" type="button">place</button>
+            <button id="btn-jump" type="button">jump</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="title" class="overlay">
+        <div class="card title-card">
+          <p class="eyebrow">a voxel sandbox with a bill to pay</p>
+          <h1>SUN<span>SPEND</span></h1>
+          <p class="tagline">The valley gives. The sun takes.</p>
+          <p class="lede">
+            Every block you break spends daylight. Ore crystallises and saplings climb while you dig,
+            so the mine is rich — but the clock is what you are really spending. Kindle a
+            <b>nine-block beacon of lightstone</b> before nightfall.
+          </p>
+          <button id="start" class="big" type="button">enter the valley</button>
+          <div class="controls">
+            <span><b>WASD</b> walk</span><span><b>Space</b> jump</span><span><b>Mouse</b> look</span>
+            <span><b>LMB</b> mine</span><span><b>RMB</b> place</span><span><b>1–7</b> hotbar</span>
+            <span><b>Shift</b> sprint</span><span><b>Esc</b> pause</span><span><b>R</b> restart</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="pause" class="overlay hidden">
+        <div class="card">
+          <p class="eyebrow">the sun waits</p>
+          <h2>Paused</h2>
+          <div class="controls">
+            <span><b>WASD</b> walk</span><span><b>Space</b> jump</span><span><b>Mouse</b> look</span>
+            <span><b>LMB</b> mine</span><span><b>RMB</b> place</span><span><b>1–7</b> hotbar</span>
+          </div>
+          <button id="resume" class="big" type="button">keep digging</button>
+          <button id="restart-pause" class="quiet" type="button">start over</button>
+        </div>
+      </div>
+
+      <div id="end" class="overlay hidden">
+        <div class="card">
+          <p class="eyebrow" id="end-eyebrow">the beacon holds</p>
+          <h2 id="end-title">Dawn breaks</h2>
+          <p id="end-line" class="lede"></p>
+          <div id="end-stats" class="end-stats"></div>
+          <button id="restart-end" class="big" type="button">another day</button>
+        </div>
+      </div>
+
+      <div id="loading">Shaping the valley…</div>
+    </main>
+    <script src="./vendor/three.min.js"></script>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,5 @@
+[
+  { "name": "1-valley.jpg", "query": "?shot=terrain&seed=7" },
+  { "name": "2-mining.jpg", "query": "?shot=mining&seed=7" },
+  { "name": "3-dusk.jpg", "query": "?shot=dusk&seed=7" }
+]

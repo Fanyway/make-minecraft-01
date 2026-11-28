@@ -1,0 +1,23 @@
+{
+  "name": "make-minecraft-01",
+  "version": "1.0.0",
+  "description": "[![Make Minecraft bounty](https://make.fun/badge/make-minecraft-01.svg)](https://make.fun/badge/make-minecraft-01.svg) [![Sunspend rank](https://make.fun/badge/make-minecraft-01/Fanyway/make-minecraft-01/rank.svg)](https://make.fun/c/make-minecraft-01) [![Sunspend reward](https://make.fun/badge/make-minecraft-01/Fanyway/make-minecraft-01/reward.svg)](https://make.fun/c/make-minecraft-01)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fanyway/make-minecraft-01.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Fanyway/make-minecraft-01/issues"
+  },
+  "homepage": "https://github.com/Fanyway/make-minecraft-01#readme",
+  "dependencies": {
+    "playwright-core": "^1.65.1"
+  }
+}
